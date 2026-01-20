@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+
+class UserController extends Controller
+{
+    public function show() 
+{ 
+    $user = auth()->user(); 
+    return view('user.profile', compact('user')); }
+}
